@@ -8,20 +8,20 @@ süsteemianalüüsist ning arendusest ja sellega seotud tegevustest (testimine j
 
 ### Esimene iteratsioon - 6. nädal
 
-    **Müüja pool/funktsionaalsus**
+**Müüja pool/funktsionaalsus**
 Toodete lisamine, eemaldamine, muutmine
 Toodetele pildi, pealkirja ja märksõnade lisamine/muutmine
-    **Andmebaasi pool**
+**Andmebaasi pool**
 Toodete loetelu
     
 ### Teine iteratsioon - 11.nädal
 
-    **Müüja pool/kasutajaliides**
+**Müüja pool/kasutajaliides**
 Ostjate registreerimine
 Ostjale funktsionaalsus
-    **Andmebaasi pool**
+**Andmebaasi pool**
 Müüjate loetelu
-    **Süsteemi pool**
+**Süsteemi pool**
 Müüjate registreerimine
 Ostjate loetelu
 
