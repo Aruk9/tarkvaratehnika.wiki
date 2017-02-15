@@ -19,7 +19,7 @@ Toodetele pildi, pealkirja ja märksõnade lisamine/muutmine
 
 Toodete loetelu
 
-**Kasutajaliides **
+**Kasutajaliides**
 
 Kasutajahaldaja
 
