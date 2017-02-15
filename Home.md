@@ -20,11 +20,16 @@ Toodete loetelu
 ### Teine iteratsioon - 11.nädal
 
 **Müüja pool/kasutajaliides**
+
 Ostjate registreerimine
 Ostjale funktsionaalsus
+
 **Andmebaasi pool**
+
 Müüjate loetelu
+
 **Süsteemi pool**
+
 Müüjate registreerimine
 Ostjate loetelu
 
