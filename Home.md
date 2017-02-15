@@ -1,4 +1,6 @@
-# Projektiplaan- Müügihaldus süsteem- SalesTrack
+# Projektiplaan  
+
+# SalesTrack - müügihaldus
 	
 Projekti eesmärgiks on luua veebipõhine müügitarkvara toodete/teenuste müügi korraldamiseks(haldamiseks). 
 Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi koosneb omakorda ärianalüüsist, süsteemianalüüsist ning arendusest ja sellega seotud tegevustest (testimine jms). Etappe võib kohaldada vastavalt olukorra muutumisele. 
