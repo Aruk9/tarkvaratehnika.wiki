@@ -27,4 +27,4 @@ Ostjate loetelu
 
 ### Kolmas iteratsioon - 16.nädal
 
-    Backendi ja frontendi omavaheline integreerimine. Pooleli jäänud asjade lõpetamine.
+Backendi ja frontendi omavaheline integreerimine. Pooleli jäänud asjade lõpetamine.
