@@ -11,6 +11,7 @@ süsteemianalüüsist ning arendusest ja sellega seotud tegevustest (testimine j
 **Müüja pool/funktsionaalsus**
 
 Toodete lisamine, eemaldamine, muutmine
+
 Toodetele pildi, pealkirja ja märksõnade lisamine/muutmine
 
 **Andmebaasi pool**
@@ -22,6 +23,7 @@ Toodete loetelu
 **Müüja pool/kasutajaliides**
 
 Ostjate registreerimine
+
 Ostjale funktsionaalsus
 
 **Andmebaasi pool**
@@ -31,6 +33,7 @@ Müüjate loetelu
 **Süsteemi pool**
 
 Müüjate registreerimine
+
 Ostjate loetelu
 
 ### Kolmas iteratsioon - 16.nädal
