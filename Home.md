@@ -9,9 +9,12 @@ süsteemianalüüsist ning arendusest ja sellega seotud tegevustest (testimine j
 ### Esimene iteratsioon - 6. nädal
 
 **Müüja pool/funktsionaalsus**
+
 Toodete lisamine, eemaldamine, muutmine
 Toodetele pildi, pealkirja ja märksõnade lisamine/muutmine
+
 **Andmebaasi pool**
+
 Toodete loetelu
     
 ### Teine iteratsioon - 11.nädal
