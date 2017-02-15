@@ -17,7 +17,18 @@ Toodetele pildi, pealkirja ja märksõnade lisamine/muutmine
 **Andmebaasi pool**
 
 Toodete loetelu
-    
+
+**Kasutajaliides** 
+
+Kasutajahaldaja
+
+Toodete vaade
+
+Uue toote lisamise vaade
+
+Toote muutmise vaade
+
+
 ### Teine iteratsioon - 11.nädal
 
 **Müüja pool/kasutajaliides**
