@@ -1,14 +1,13 @@
-# Projektiplaan
-    
+# Projektiplaan-Müügihaldus süsteem
+	
 Projekti eesmärgiks on luua veebipõhine müügitarkvara toodete/teenuste müügi korraldamiseks(haldamiseks). 
-Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi koosneb omakorda ärianalüüsist, 
-süsteemianalüüsist ning arendusest ja sellega seotud tegevustest (testimine jms). Etappe võib kohaldada vastavalt olukorra muutumisele. 
+Veebikeskkonna arendus koosneb kolmest iteratsioonist, millest igaüks eraldi koosneb omakorda ärianalüüsist, süsteemianalüüsist ning arendusest ja sellega seotud tegevustest (testimine jms). Etappe võib kohaldada vastavalt olukorra muutumisele. 
 
 ## Iteratsioonid
 
 ### Esimene iteratsioon - 6. nädal
 
-**Müüja pool/funktsionaalsus**
+**Müüja pool**
 
 Toodete lisamine, eemaldamine, muutmine
 
@@ -18,7 +17,7 @@ Toodetele pildi, pealkirja ja märksõnade lisamine/muutmine
 
 Toodete loetelu
 
-**Kasutajaliides** 
+**Kasutajaliides **
 
 Kasutajahaldaja
 
@@ -28,7 +27,6 @@ Uue toote lisamise vaade
 
 Toote muutmise vaade
 
-
 ### Teine iteratsioon - 11.nädal
 
 **Müüja pool/kasutajaliides**
@@ -37,9 +35,13 @@ Ostjate registreerimine
 
 Ostjale funktsionaalsus
 
+Toote ostukorvi lisamine
+
 **Andmebaasi pool**
 
 Müüjate loetelu
+
+Laoseisu muutumine vastavalt müügile
 
 **Süsteemi pool**
 
