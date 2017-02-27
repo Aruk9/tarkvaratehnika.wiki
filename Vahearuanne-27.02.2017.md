@@ -30,3 +30,15 @@ Kadri Liis -
 Projekt edeneb edukalt, kuid hetkel näeme, et suurimaks väljakutseks osutub veebilehe suhtlus andmebaasiga. Väikeseks, kuid mitte ületamatuks probleemiks on kujunenud ka meeskonnasisene ülesannete jaotus, sest paljusid asju ei õnnestu samaaegselt teha. 
 
 ***
+
+## __Lean põhimõtted, mida kasutame
+
+1) Pidev tagasiside (Constant feedback)
+
+2) Austame üksteist ja teineteise aega (Respect people/team)
+
+3) Lihtsus (Keep it simple) "Don’t over-engineer."
+
+4) Build quality in.
+
+5) Deliver fast.
