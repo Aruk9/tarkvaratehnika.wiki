@@ -19,7 +19,9 @@ Esileht peab olema informatiivne ja ahvatlev. - Tähe-Kai/2 tundi/6.03
 ## Raport
 
 Tähe-Kai - 
-Sandra - 
+
+Sandra -
+
 Kadri Liis - 
 
 ***
