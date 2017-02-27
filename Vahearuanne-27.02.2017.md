@@ -12,7 +12,7 @@ Kõikide toodete nimekirjas peab olema võimalik redigeerida ja eemaldada igat t
 
 ## Uue kasutajana saan esilehel tutvuda pakutava teenusega, et soovi korral seda kasutama hakata.
 
-Esileht peab olema informatiivne ja ahvatlev. - Tähe-Kai/2 tundi/6.03
+Esileht peab olema informatiivne ja kliendi jaoks ahvatlev. - Tähe-Kai/2 tundi/6.03
 
 ***
 
