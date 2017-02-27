@@ -18,7 +18,7 @@ Esileht peab olema informatiivne ja ahvatlev. - Tähe-Kai/2 tundi/6.03
 
 ## Raport
 
-Tähe-Kai - 
+Tähe-Kai - Siiani olen tegelenud front-end'i arendamisega. Veebirakenduse esialgne formaat on valmis. Peafunktsionaalsusega lehtede põhjad on valmis. 
 
 Sandra -
 
