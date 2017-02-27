@@ -31,7 +31,7 @@ Projekt edeneb edukalt, kuid hetkel näeme, et suurimaks väljakutseks osutub ve
 
 ***
 
-## __Lean põhimõtted, mida kasutame
+## Lean põhimõtted, mida kasutame
 
 1) Pidev tagasiside (Constant feedback)
 
