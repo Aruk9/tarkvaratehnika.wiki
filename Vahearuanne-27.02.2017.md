@@ -20,7 +20,7 @@ Esileht peab olema informatiivne ja kliendi jaoks ahvatlev. - Tähe-Kai/2 tundi/
 
 Tähe-Kai - Siiani olen tegelenud front-end'i arendamisega. Veebirakenduse esialgne formaat on valmis. Peafunktsionaalsusega lehtede põhjad on valmis. 
 
-Sandra -
+Sandra - Olen siiani tegelenud Andmebaasi poolega ning üritanud välja mõelda, kuidas back-end ja front-end omavahel kokku panna. Andmebaasi pool on valmis, kuid nende kokkupanemine on veel natuke segane.
 
 Kadri Liis - Tegelenud front-end'iga, koosolekute korraldamisega.
 
