@@ -22,7 +22,7 @@ Tähe-Kai - Siiani olen tegelenud front-end'i arendamisega. Veebirakenduse esial
 
 Sandra -
 
-Kadri Liis - 
+Kadri Liis - Tegelenud front-end'iga, koosolekute korraldamisega.
 
 ***
 ## Projekti seis/ probleemid
