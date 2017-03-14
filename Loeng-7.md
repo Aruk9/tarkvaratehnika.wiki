@@ -4,11 +4,15 @@ Konkreetsem tööülesannete planeerimine (kuupäeva ja kellaajaliselt)
 
 Tehnoloogia - Tuleb õppida uusi tehnoloogiaid. Selle nädala jooksul tuleb asjad käima saada.
 
-1. 
+1. Kui selge on teie grupi eesmärk?
 
-2.
+- täna - Täna tundub eesmärk pigem hägusem kui algul
 
-3.
+- 1.-3. nädalal
+
+2. Kuivõrd nõustusite grupi eesmärkidega
+
+3. Kui tulemuslik on grupi töö
 
 4. Mis on projekti puhul motivaatoriks
 
@@ -28,5 +32,14 @@ Tehnoloogia - Tuleb õppida uusi tehnoloogiaid. Selle nädala jooksul tuleb asja
 
 - 1.-3. nädalal
 
-7. 
+7. Kas olete oma grupiga rahul?
 
+- täna
+
+- 1.-3. nädalal
+
+8. Kuidas tunnete, kas teie kaaslased on rahul?
+
+- täna
+
+- 1.-3. nädalal
