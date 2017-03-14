@@ -50,7 +50,7 @@ Tähe-Kai - arvan, et grupp on hetkel kujunemise faasis
 
 ## Mida teeme järgmisesse faasi jõudmiseks
 
-Järgmisesse faasi jõudmiseks peame iganädalasi koosolekuid, et grupiliikmetega rohkem aega veeta ja jõuda kohanemise faasi, kuid ilma konfliktideta.
+Järgmisesse faasi jõudmiseks peame iganädalasi koosolekuid, et grupiliikmetega rohkem aega veeta ja jõuda kohanemise faasi, kuid ilma konfliktideta. Koos olles tuleks eesmärk põhjalikumalt lahti mõtestada projekti detailid ja ülesanded.
 
 ## Kas ja millised on konfliktid
 
