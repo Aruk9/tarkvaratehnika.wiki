@@ -43,3 +43,7 @@ Tehnoloogia - Tuleb õppida uusi tehnoloogiaid. Selle nädala jooksul tuleb asja
 - täna
 
 - 1.-3. nädalal
+
+## Millises faasis on grupp praegu
+
+Tähe-Kai - arvan, et grupp on hetkel kujunemise ja kohanemise vahefaasis, kuid konflikte ei ole. 
