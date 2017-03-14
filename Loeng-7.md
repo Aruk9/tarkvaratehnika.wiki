@@ -46,4 +46,12 @@ Tehnoloogia - Tuleb õppida uusi tehnoloogiaid. Selle nädala jooksul tuleb asja
 
 ## Millises faasis on grupp praegu
 
-Tähe-Kai - arvan, et grupp on hetkel kujunemise ja kohanemise vahefaasis, kuid konflikte ei ole. 
+Tähe-Kai - arvan, et grupp on hetkel kujunemise faasis 
+
+## Mida teeme järgmisesse faasi jõudmiseks
+
+Järgmisesse faasi jõudmiseks peame iganädalasi koosolekuid, et grupiliikmetega rohkem aega veeta ja jõuda kohanemise faasi, kuid ilma konfliktideta.
+
+## Kas ja millised on konfliktid
+
+Hetkel konflikte ei ole.
