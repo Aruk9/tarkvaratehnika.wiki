@@ -1,1 +1,1 @@
-/Users/anonapsep/Downloads/17474669_1637662829584945_552111927_n.jpg
+https://docs.google.com/document/d/1L-Auo1k5MJAWeD-9CN2HbSrWBnk_edPrX13QK8H3MXg/edit?usp=sharing
