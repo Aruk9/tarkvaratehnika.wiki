@@ -8,7 +8,7 @@
 
 # Raport
 
-Tähe-Kai - front-endi lihvimine ja edasi arendamine. 
+Tähe-Kai - front-endi lihvimine ja edasi arendamine. Teise iteratsiooni käigus täiendasid front-end'i just kasutaja vaate poolelt, et kasutajal oleks rakenduses võimalik kasutada erinevaid funktsionaalsusi.
 
 Sandra - back-end ja front-end omavaheline suhtlus, andmebaasidega tegelemine. 
 
@@ -18,4 +18,6 @@ Kadri Liis - koosolekute korraldamine ja läbiviimine. Analüüsi pool, iteratsi
 
 # Projekti seis/ probleemid
 
-Projekt edeneb. Oleme ületanud mitmeid probleeme nii aine töö raames kui ka grupisiseste erimeelsustega. Projekti töö hakkab lõpuks ilusti sujuma. 
+Projekt edeneb. Oleme ületanud mitmeid probleeme nii aine töö raames kui ka grupisiseste erimeelsustega. Projekti töö hakkab lõpuks ilusti sujuma. Tähe-Kai ja Sandra said edukalt tööle näidisprojekti front- ja back-endi, mille põhjal saab ka oma projekti ühendamist teha. Kadri analüüsis aktiivselt projekti nõrkusi ja tugevusi.
+
+Praeguseks oleme edukalt üle läinud html'ilt ja php'lt, Aureliale ja Spring Bootile. Edasi jätkame tööd nende raamistikega. Oleme ka tööle saanud gitkrakeni, millega jagame üksteisega pievalt täienevat koodi.
