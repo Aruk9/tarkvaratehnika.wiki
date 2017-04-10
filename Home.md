@@ -35,22 +35,28 @@ Toote muutmise vaade
 
 Ostjate registreerimine
 
-Ostjale funktsionaalsus
+Sisse logimine
 
-Toote ostukorvi lisamine
+Müüja funktsionaalsus  - kaupade lisamine/vaatamine/kustutamine
+
+Müüja vaade aurelias
 
 **Andmebaasi pool**
 
 Müüjate loetelu
 
-Laoseisu muutumine vastavalt müügile
-
-**Süsteemi pool**
-
 Müüjate registreerimine
 
-Ostjate loetelu
+Toodete loetelu loomine
+
+Klientide loetelu loomine
 
 ### Kolmas iteratsioon - 16.nädal
 
-Backendi ja frontendi omavaheline integreerimine. Pooleli jäänud asjade lõpetamine.
+Toote ostukorvi lisamine 
+
+Laoseisu muutumine vastavalt müügile
+
+Sorteerimine (otsingus)
+
+Müüja funktsionaalsus - kaupade muutmine
