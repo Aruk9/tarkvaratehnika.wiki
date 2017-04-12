@@ -1,1 +1,1 @@
-https://docs.google.com/document/d/1L-Auo1k5MJAWeD-9CN2HbSrWBnk_edPrX13QK8H3MXg/edit?usp=sharing
+http://imgur.com/PnJzbpX
