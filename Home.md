@@ -41,6 +41,8 @@ Müüja funktsionaalsus  - kaupade lisamine/vaatamine/kustutamine
 
 Müüja vaade aurelias
 
+Sisse logimine
+
 **Andmebaasi pool**
 
 Toodete loetelu loomine
@@ -54,7 +56,5 @@ Toote ostukorvi lisamine
 Laoseisu muutumine vastavalt müügile
 
 Ostutšeki saatmine meili teel
-
-Sisse logimine
 
 Müüja funktsionaalsus - kaupade muutmine
