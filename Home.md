@@ -35,17 +35,11 @@ Toote muutmise vaade
 
 Ostjate registreerimine
 
-Sisse logimine
-
 Müüja funktsionaalsus  - kaupade lisamine/vaatamine/kustutamine
 
 Müüja vaade aurelias
 
 **Andmebaasi pool**
-
-Müüjate loetelu
-
-Müüjate registreerimine
 
 Toodete loetelu loomine
 
@@ -54,6 +48,8 @@ Klientide loetelu loomine
 ### Kolmas iteratsioon - 16.nädal
 
 Toote ostukorvi lisamine 
+
+Sisse logimine
 
 Laoseisu muutumine vastavalt müügile
 
