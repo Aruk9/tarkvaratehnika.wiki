@@ -10,13 +10,9 @@ Müüjale funktsionaalsus - sisse logides jõuab müüja oma myaccount avalehele
 
 Toote ostukorvi lisamine - lükkub kolmandasse iteratsiooni
 
-Sisse logimine - sisse logimise html vorm on valmis, ootab andmebaasiga sidumist
+Sisse logimine - sisse logimise html vorm on valmis, lükkub kolmandasse iteratsiooni
 
 ### Andmebaasi pool
-
-Müüjate registreerimine
-
-Müüjate loetelu
 
 Laoseisu muutumine vastavalt müügile - lükkub kolmandasse iteratsiooni
 
