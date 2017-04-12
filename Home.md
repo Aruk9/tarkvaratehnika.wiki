@@ -35,6 +35,8 @@ Toote muutmise vaade
 
 Ostjate registreerimine
 
+Sorteerimine (otsingus)
+
 Müüja funktsionaalsus  - kaupade lisamine/vaatamine/kustutamine
 
 Müüja vaade aurelias
@@ -49,10 +51,10 @@ Klientide loetelu loomine
 
 Toote ostukorvi lisamine 
 
-Sisse logimine
-
 Laoseisu muutumine vastavalt müügile
 
-Sorteerimine (otsingus)
+Ostutšeki saatmine meili teel
+
+Sisse logimine
 
 Müüja funktsionaalsus - kaupade muutmine
