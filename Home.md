@@ -51,6 +51,8 @@ Klientide loetelu loomine
 
 ### Kolmas iteratsioon - 16.nädal
 
+Sisse logimine
+
 Toote ostukorvi lisamine 
 
 Laoseisu muutumine vastavalt müügile
