@@ -2,9 +2,9 @@
 
 HEAD
 
-+Ignädalased koosolekud [K, T, S]
-+Tundub, et teiste rühmadega võrreldes oleme jõudnud umbes sama kaugele [K]
-Ühtlustunud visioon lõpp-produktist [K, S]
+Ignädalased koosolekud [K, T, S]   
+Tundub, et teiste rühmadega võrreldes oleme jõudnud umbes sama kaugele [K]  
+Ühtlustunud visioon lõpp-produktist [K, S]   
 Nõutud raamistike töösse rakendamine õnnestus edukalt [T, S, K]
 Omavaheline suhtlemine [S]
 Võrdne koormus [T]
