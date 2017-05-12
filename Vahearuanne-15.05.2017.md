@@ -8,8 +8,15 @@
 
 ### Andmebaasi pool
 
+Sisse logimine - 
 
+Toote ostukorvi lisamine - 
 
+Laoseisu muutumine vastavalt müügile - 
+
+Ostutšeki saatmine meili teel - 
+
+Müüja funktsionaalsus - kaupade muutmine - 
 
 ***
 
@@ -24,4 +31,4 @@ Kadri Liis - koosolekute korraldamine ja läbiviimine. Iteratsiooniplaani hoidmi
 ***
 
 # Projekti seis/ probleemid
-
+Projekt on valminud edukalt, oleme ületanud mitmeid probleeme nii rühma siseselt kui ka programmiga tegeledes. 
