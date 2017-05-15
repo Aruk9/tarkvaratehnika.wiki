@@ -4,15 +4,15 @@
 
 ### Andmebaas
 
-Sisse logimine - 
+Sisse logimine - ?
 
-Toote ostukorvi lisamine - 
+Toote ostukorvi lisamine - olemas ja toimib
 
-Laoseisu muutumine vastavalt müügile - 
+Laoseisu muutumine vastavalt müügile - olemas ja toimib
 
-Ostutšeki saatmine meili teel - 
+Ostutšeki saatmine meili teel - puudub ja tuleb kunagi uuendusega
 
-Müüja funktsionaalsus - kaupade muutmine - 
+Müüja funktsionaalsus - kaupade muutmine - olemas ja toimib
 
 ***
 
