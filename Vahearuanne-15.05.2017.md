@@ -4,7 +4,7 @@
 
 ### Andmebaas
 
-Sisse logimine - ?
+Sisse logimine - esmane versioon olemas
 
 Toote ostukorvi lisamine - olemas ja toimib
 
