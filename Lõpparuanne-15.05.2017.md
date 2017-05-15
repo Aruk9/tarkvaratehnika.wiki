@@ -10,7 +10,7 @@ Toote ostukorvi lisamine - olemas ja toimib
 
 Laoseisu muutumine vastavalt müügile - olemas ja toimib
 
-Ostutšeki saatmine meili teel - puudub ja tuleb kunagi uuendusega
+Ostutšeki saatmine meili teel - ?
 
 Müüja funktsionaalsus - kaupade muutmine - olemas ja toimib
 
