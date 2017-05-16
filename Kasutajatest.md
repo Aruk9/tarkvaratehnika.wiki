@@ -9,7 +9,7 @@ Hüpotees: Esialgselt valitud sinine / roosa värvilahendus võib olla inimestel
 A) Sinine / hall
 B) Sinine / roosa
 
-## Tulemusi analüüsisime nii eelistuse põhjal, kui ka uurisime soolisi erinevusi.
+### Tulemusi analüüsisime nii eelistuse põhjal, kui ka uurisime soolisi erinevusi.
 
 Küsitlusele vastas 48 inimest, neist 17 mehed ja 31 naised.
 
