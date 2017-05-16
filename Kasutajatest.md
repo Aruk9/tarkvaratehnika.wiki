@@ -7,6 +7,7 @@ Hüpotees: Esialgselt valitud sinine / roosa värvilahendus võib olla inimestel
 ### Valikus oli 
 
 A) Sinine / hall
+
 B) Sinine / roosa
 
 ### Tulemusi analüüsisime nii eelistuse põhjal, kui ka uurisime soolisi erinevusi.
