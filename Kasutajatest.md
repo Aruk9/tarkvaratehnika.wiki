@@ -1,14 +1,16 @@
 ## Kasutajatesti kokkuvõte
 
-Testisime millist värvilahendust eelistaksid veebirakenduse kasutajad meelsamini.
+Testisime, millist värvilahendust eelistaksid veebirakenduse kasutajad meelsamini.
 
 Hüpotees: Esialgselt valitud sinine / roosa värvilahendus võib olla inimestele eemaletõukav.
 
 ### Valikus oli 
 
-A) Sinine / hall
+A) Sinine / hall    
+http://imgur.com/oLaVkNf
 
-B) Sinine / roosa
+B) Sinine / roosa    
+http://imgur.com/fa4vyTP
 
 ### Tulemusi analüüsisime nii eelistuse põhjal, kui ka uurisime soolisi erinevusi.
 
@@ -20,5 +22,5 @@ Meeste lõikes 17 vastajast 12 eelistasid sinine / hall kombinatsiooni ning 5 si
 
 Naiste lõikes eelistasid 23 vastajat sinine / hall kombinatsiooni  ja 8 sinine / roosa kooslust. Kokku oli vastajaid naisi 31.
 
-Testist järeldame, et esialgu planeeritud sinine / roosa lahendus tuleks vahetada neutraalsema sinine / hall värvikombiantsiooni vastu.
+Testist järeldame, et esialgu planeeritud sinine / roosa lahendus tuleks vahetada neutraalsema sinine / hall värvikombinatsiooni vastu.
 
