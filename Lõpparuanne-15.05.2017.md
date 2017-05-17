@@ -4,13 +4,13 @@
 
 ### Andmebaas
 
-Sisse logimine - ?
+Sisse logimine - puudub
 
 Toote ostukorvi lisamine - olemas ja toimib
 
 Laoseisu muutumine vastavalt müügile - olemas ja toimib
 
-Ostutšeki saatmine meili teel - ?
+Ostutšeki saatmine meili teel - olemas ja toimib
 
 Müüja funktsionaalsus - kaupade muutmine - olemas ja toimib
 
@@ -20,7 +20,7 @@ Müüja funktsionaalsus - kaupade muutmine - olemas ja toimib
 
 Tähe-Kai - Frontend poole arendamine ning aitamine mõninga funktsionaalsusega backendis. Veebirakenduse silumine ennem esitlust. Kasutajatesti läbi viimine.
 
-Sandra - backendi arendamine
+Sandra - backend poole arendamine (sisselogimine, emaili saatmine)
 
 Kadri Liis - koosolekute korraldamine ja läbiviimine. Iteratsiooniplaani hoidmine ja sellest kinnipidamine, vaheülesanded ja ülesannete tähtajaline lahendamine. Meeldetuletused ülesannete, loengutestide, koosolekute ja tähtaegade kohta. 
 
