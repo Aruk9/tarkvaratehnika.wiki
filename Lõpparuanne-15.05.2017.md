@@ -18,7 +18,7 @@ Müüja funktsionaalsus - kaupade muutmine - olemas ja toimib
 
 # Raport
 
-Tähe-Kai - 
+Tähe-Kai - Frontend poole arendamine ning aitamine mõninga funktsionaalsusega backendis. Veebirakenduse silumine ennem esitlust. Kasutajatesti läbi viimine.
 
 Sandra - 
 
