@@ -20,7 +20,7 @@ Müüja funktsionaalsus - kaupade muutmine - olemas ja toimib
 
 Tähe-Kai - Frontend poole arendamine ning aitamine mõninga funktsionaalsusega backendis. Veebirakenduse silumine ennem esitlust. Kasutajatesti läbi viimine.
 
-Sandra - 
+Sandra - backendi arendamine
 
 Kadri Liis - koosolekute korraldamine ja läbiviimine. Iteratsiooniplaani hoidmine ja sellest kinnipidamine, vaheülesanded ja ülesannete tähtajaline lahendamine. Meeldetuletused ülesannete, loengutestide, koosolekute ja tähtaegade kohta. 
 
